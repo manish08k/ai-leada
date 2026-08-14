@@ -1,0 +1,4 @@
+[
+  {"name": "python_automation", "query": "python automation", "platforms": ["remoteok", "weworkremotely", "workingnomads"], "min_score": 2, "auto_approve_score": 6, "enrich_contacts": true},
+  {"name": "react_frontend", "query": "react frontend", "platforms": ["remoteok", "guru"], "min_score": 1}
+]
